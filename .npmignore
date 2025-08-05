@@ -1,0 +1,47 @@
+# Source files (only ship compiled dist)
+src/
+tsconfig.json
+
+# Development files
+.env
+.env.*
+*.log
+
+# Test files
+__tests__/
+*.test.ts
+*.test.js
+jest.config.js
+coverage/
+
+# Development tools
+.eslintrc.*
+.prettierrc*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+
+# Git files
+.git/
+.gitignore
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Only include essential files
+!dist/
+!package.json
+!README.md
+!LICENSE

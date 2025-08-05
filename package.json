@@ -1,0 +1,72 @@
+{
+  "name": "codecontext-cli",
+  "version": "2.0.0",
+  "description": "CodeContextPro CLI - Local-first persistent memory for AI coding assistants with SQLite + FTS5 search",
+  "main": "dist/index.js",
+  "bin": {
+    "ccpro": "dist/cli.js",
+    "codecontext": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "test": "jest --passWithNoTests",
+    "lint": "eslint \"src/**/*.ts\"",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "prepublishOnly": "npm run build",
+    "publish:patch": "npm version patch && npm publish",
+    "publish:minor": "npm version minor && npm publish",
+    "publish:major": "npm version major && npm publish"
+  },
+  "keywords": [
+    "ai",
+    "memory",
+    "coding-assistant",
+    "claude",
+    "chatgpt",
+    "sqlite",
+    "fts5",
+    "search",
+    "cli",
+    "developer-tools",
+    "context",
+    "persistent-memory",
+    "local-first",
+    "polar"
+  ],
+  "author": "CodeContext Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jahboukie/codecontext-cli.git"
+  },
+  "homepage": "https://github.com/jahboukie/codecontext-cli#readme",
+  "bugs": {
+    "url": "https://github.com/jahboukie/codecontext-cli/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "commander": "^14.0.0",
+    "dotenv": "^17.2.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.1.0",
+    "@typescript-eslint/eslint-plugin": "^8.38.0",
+    "@typescript-eslint/parser": "^8.38.0",
+    "eslint": "^9.31.0",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.0.0",
+    "ts-node": "^10.0.0",
+    "typescript": "^5.7.2"
+  }
+}
